@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Sell in 30 languages by Friday</title>
+  <desc id="description">Versalo translates Shopify stores into 30 languages in one click.</desc>
+  <rect width="1200" height="630" fill="#f5f6f8"/>
+  <circle cx="1050" cy="80" r="290" fill="#dbeafe"/>
+  <circle cx="115" cy="610" r="240" fill="#e0e7ff"/>
+  <rect x="76" y="72" width="1048" height="486" rx="36" fill="#ffffff"/>
+  <text x="140" y="168" fill="#2563eb" font-family="Arial, sans-serif" font-size="38" font-weight="700">Versalo</text>
+  <text x="140" y="310" fill="#111418" font-family="Arial, sans-serif" font-size="68" font-weight="700">Sell in 30 languages</text>
+  <text x="140" y="396" fill="#111418" font-family="Arial, sans-serif" font-size="68" font-weight="700">by Friday</text>
+  <text x="140" y="474" fill="#6b7280" font-family="Arial, sans-serif" font-size="30">Translate your Shopify store in one click.</text>
+</svg>
